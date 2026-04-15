@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contador com função</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class = "container">
+        <h1>Contador</h1>
+        <p id = "contador">0</p>
+        <button onclick = "aumentar()" >Aumentar</button>
+        <button onclick = "diminuir()">Diminuir</button>
+        <button onclick = "resetar()">Resetar</button>
+    </div>
+    <script>
+        let contador = 0;
+        function atualizar_display(){
+            document.getElementById('contador').innerText = contador;
+        };
+        function aumentar(){
+            contador++;
+            atualizar_display();
+
+        }
+        function diminuir(){
+            if(contador > 0 ){
+                contador--;
+            };
+            atualizar_display();
+        }
+        function resetar(){
+            contador = 0;
+            atualizar_display();
+        }
+    </script>
+</body>
+</html>
